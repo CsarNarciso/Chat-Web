@@ -164,7 +164,6 @@ https://www.postman.com/csarnarciso/chat-web/overview
 
 ----------------------
 
-# Im looking for my first dev job ♥ 
 ### Contact with me!
 <img align="center" width="70" src="https://i.pinimg.com/originals/0d/c9/68/0dc968448592a7d533096b74c263cc40.gif" />
 
